@@ -1,0 +1,17 @@
+[gd_scene load_steps=3 format=3 uid="uid://b8sg7h8qipjf4"]
+
+[ext_resource type="FontFile" uid="uid://fi7sbh4xhmpo" path="res://Fonts/Retro Gaming.ttf" id="1_iitnt"]
+[ext_resource type="Script" uid="uid://lh2v8y3jy1x" path="res://Scripts/troop_label.gd" id="2_iitnt"]
+
+[node name="Control" type="Label"]
+anchors_preset = -1
+anchor_right = 0.2
+anchor_bottom = 0.064
+offset_right = 88.0
+offset_bottom = -7.04
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("1_iitnt")
+theme_override_font_sizes/font_size = 11
+text = "WARRIORS: W-1, A-2, M-3"
+script = ExtResource("2_iitnt")

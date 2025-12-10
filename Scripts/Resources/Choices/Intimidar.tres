@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ChoiceResource" load_steps=2 format=3 uid="uid://cgw6lsv05yrju"]
+
+[ext_resource type="Script" uid="uid://tfkhon6b47q0" path="res://Scripts/Resources/Choices/choiceResource.gd" id="1_eu7je"]
+
+[resource]
+script = ExtResource("1_eu7je")
+text = "Lutar"
+guerra_change = 1
+artes_change = 0
+manha_change = -1
+warriors_change_percentage = 0.0

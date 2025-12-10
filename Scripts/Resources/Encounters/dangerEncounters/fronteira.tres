@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="EventResource" load_steps=5 format=3 uid="uid://chp7qa1suhxva"]
+
+[ext_resource type="Script" uid="uid://tfkhon6b47q0" path="res://Scripts/Resources/Choices/choiceResource.gd" id="1_umlpu"]
+[ext_resource type="Resource" uid="uid://c6ah8sm4he3mk" path="res://Scripts/Resources/Choices/Negociar.tres" id="2_umlpu"]
+[ext_resource type="Resource" uid="uid://dtx24e2j8qvys" path="res://Scripts/Resources/Choices/Lutar.tres" id="3_qntvf"]
+[ext_resource type="Script" uid="uid://t2sjpjt4c1xy" path="res://Scripts/Resources/Encounters/eventResource.gd" id="4_mf1qf"]
+
+[resource]
+script = ExtResource("4_mf1qf")
+event_text = "Barrados por um Exército"
+event_type = 2
+isFaction = false
+choices = Array[ExtResource("1_umlpu")]([ExtResource("2_umlpu"), ExtResource("3_qntvf")])
+required_faction_tags = Array[String]([])

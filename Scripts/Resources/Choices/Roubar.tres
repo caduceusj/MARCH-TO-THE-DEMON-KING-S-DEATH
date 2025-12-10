@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ChoiceResource" load_steps=2 format=3 uid="uid://b41equntuwch5"]
+
+[ext_resource type="Script" uid="uid://tfkhon6b47q0" path="res://Scripts/Resources/Choices/choiceResource.gd" id="1_3b2x2"]
+
+[resource]
+script = ExtResource("1_3b2x2")
+text = "Roubar"
+guerra_change = 1
+artes_change = 0
+manha_change = 0
+warriors_change_percentage = 0.0

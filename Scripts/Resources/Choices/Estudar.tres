@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ChoiceResource" load_steps=2 format=3 uid="uid://d4njgsj20m0nv"]
+
+[ext_resource type="Script" uid="uid://tfkhon6b47q0" path="res://Scripts/Resources/Choices/choiceResource.gd" id="1_iijo3"]
+
+[resource]
+script = ExtResource("1_iijo3")
+text = "Estudar"
+guerra_change = -1
+artes_change = 1
+manha_change = 0
+warriors_change_percentage = 0.0

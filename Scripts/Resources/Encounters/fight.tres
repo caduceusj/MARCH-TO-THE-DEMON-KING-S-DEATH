@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="EventResource" load_steps=5 format=3 uid="uid://bry12m85s3lh"]
+
+[ext_resource type="Script" uid="uid://t2sjpjt4c1xy" path="res://Scripts/Resources/Encounters/eventResource.gd" id="1_1edqw"]
+[ext_resource type="Script" uid="uid://tfkhon6b47q0" path="res://Scripts/Resources/Choices/choiceResource.gd" id="1_cfqci"]
+
+[sub_resource type="Resource" id="Resource_4a77r"]
+script = ExtResource("1_cfqci")
+text = "Apaziguar"
+guerra_change = 0
+artes_change = 0
+manha_change = 0
+warriors_change_percentage = 0.0
+metadata/_custom_type_script = "uid://tfkhon6b47q0"
+
+[sub_resource type="Resource" id="Resource_bd0lw"]
+script = ExtResource("1_cfqci")
+text = "Instigar"
+guerra_change = 0
+artes_change = 0
+manha_change = 0
+warriors_change_percentage = 0.0
+metadata/_custom_type_script = "uid://tfkhon6b47q0"
+
+[resource]
+script = ExtResource("1_1edqw")
+event_text = "Dois soldados brigam entre si"
+event_type = 1
+isFaction = false
+choices = Array[ExtResource("1_cfqci")]([SubResource("Resource_4a77r"), SubResource("Resource_bd0lw")])
+required_faction_tags = Array[String](["warrior"])

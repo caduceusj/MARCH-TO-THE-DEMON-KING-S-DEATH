@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ChoiceResource" load_steps=2 format=3 uid="uid://c6ah8sm4he3mk"]
+
+[ext_resource type="Script" uid="uid://tfkhon6b47q0" path="res://Scripts/Resources/Choices/choiceResource.gd" id="1_y5v80"]
+
+[resource]
+script = ExtResource("1_y5v80")
+text = "Negociar"
+guerra_change = -1
+artes_change = 1
+manha_change = 0
+warriors_change_percentage = 0.0

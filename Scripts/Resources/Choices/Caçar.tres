@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ChoiceResource" load_steps=2 format=3 uid="uid://dr2skj0lj20go"]
+
+[ext_resource type="Script" uid="uid://tfkhon6b47q0" path="res://Scripts/Resources/Choices/choiceResource.gd" id="1_iwtby"]
+
+[resource]
+script = ExtResource("1_iwtby")
+text = "Caçar"
+guerra_change = 0
+artes_change = -1
+manha_change = 1
+warriors_change_percentage = 0.0

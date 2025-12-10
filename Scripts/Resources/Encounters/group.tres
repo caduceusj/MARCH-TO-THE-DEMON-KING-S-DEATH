@@ -1,0 +1,53 @@
+[gd_resource type="Resource" script_class="EventResource" load_steps=8 format=3 uid="uid://d4ckcoedq824q"]
+
+[ext_resource type="Script" uid="uid://tfkhon6b47q0" path="res://Scripts/Resources/Choices/choiceResource.gd" id="1_5pwnj"]
+[ext_resource type="Script" uid="uid://t2sjpjt4c1xy" path="res://Scripts/Resources/Encounters/eventResource.gd" id="2_2k307"]
+[ext_resource type="Script" uid="uid://b0d254353md1r" path="res://Scripts/Resources/Factions/factionResource.gd" id="2_seefo"]
+
+[sub_resource type="Resource" id="Resource_seefo"]
+script = ExtResource("2_seefo")
+faction_name = "Nome da Facção"
+guerra = 0
+artes = 0
+manha = 0
+troops = 125
+tags = Array[String]([])
+metadata/_custom_type_script = "uid://b0d254353md1r"
+
+[sub_resource type="Resource" id="Resource_2k307"]
+script = ExtResource("1_5pwnj")
+Faction = SubResource("Resource_seefo")
+text = "Reject"
+guerra_change = 0
+artes_change = 0
+manha_change = 0
+warriors_change_percentage = 0.0
+metadata/_custom_type_script = "uid://tfkhon6b47q0"
+
+[sub_resource type="Resource" id="Resource_gnb0f"]
+script = ExtResource("2_seefo")
+faction_name = "Nome da Facção"
+guerra = 0
+artes = 0
+manha = 0
+troops = 125
+tags = Array[String]([])
+metadata/_custom_type_script = "uid://b0d254353md1r"
+
+[sub_resource type="Resource" id="Resource_6wu2x"]
+script = ExtResource("1_5pwnj")
+Faction = SubResource("Resource_gnb0f")
+text = "Accept"
+guerra_change = 0
+artes_change = 0
+manha_change = 0
+warriors_change_percentage = 0.0
+metadata/_custom_type_script = "uid://tfkhon6b47q0"
+
+[resource]
+script = ExtResource("2_2k307")
+event_text = ""
+event_type = 0
+isFaction = true
+choices = Array[ExtResource("1_5pwnj")]([SubResource("Resource_2k307"), SubResource("Resource_6wu2x")])
+required_faction_tags = Array[String]([])

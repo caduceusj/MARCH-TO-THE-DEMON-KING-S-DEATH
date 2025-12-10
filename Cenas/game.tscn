@@ -1,0 +1,88 @@
+[gd_scene load_steps=11 format=3 uid="uid://b14b5khl58dv7"]
+
+[ext_resource type="Script" uid="uid://d0mh2s88kkqk5" path="res://Scripts/game.gd" id="1_fd8wr"]
+[ext_resource type="Script" uid="uid://t2sjpjt4c1xy" path="res://Scripts/Resources/Encounters/eventResource.gd" id="2_pn5db"]
+[ext_resource type="FontFile" uid="uid://fi7sbh4xhmpo" path="res://Fonts/Retro Gaming.ttf" id="2_wm8yg"]
+[ext_resource type="Resource" uid="uid://d4ckcoedq824q" path="res://Scripts/Resources/Encounters/group.tres" id="3_0ft7o"]
+[ext_resource type="Resource" uid="uid://bry12m85s3lh" path="res://Scripts/Resources/Encounters/fight.tres" id="4_0ft7o"]
+[ext_resource type="Resource" uid="uid://chp7qa1suhxva" path="res://Scripts/Resources/Encounters/dangerEncounters/fronteira.tres" id="4_vs7dt"]
+[ext_resource type="Resource" uid="uid://du881mn0jf3hy" path="res://Scripts/Resources/Encounters/dangerEncounters/inverno.tres" id="5_1br2i"]
+[ext_resource type="Resource" uid="uid://x0e2mm2xdufu" path="res://Scripts/Resources/Encounters/dangerEncounters/ponte.tres" id="6_8pqqy"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fd8wr"]
+bg_color = Color(0.545416, 0.407974, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_n2x6i"]
+bg_color = Color(0.0562916, 0.0562916, 0.0562916, 1)
+
+[node name="Game" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+localize_numeral_system = false
+script = ExtResource("1_fd8wr")
+non_conflict_events = Array[ExtResource("2_pn5db")]([ExtResource("3_0ft7o"), ExtResource("4_vs7dt"), ExtResource("5_1br2i"), ExtResource("6_8pqqy")])
+all_possible_events = Array[ExtResource("2_pn5db")]([ExtResource("4_0ft7o"), ExtResource("3_0ft7o"), ExtResource("4_vs7dt"), ExtResource("5_1br2i"), ExtResource("6_8pqqy")])
+conflict_events = Array[ExtResource("2_pn5db")]([ExtResource("4_0ft7o")])
+
+[node name="Panels" type="Control" parent="."]
+anchors_preset = 0
+offset_right = 640.0
+offset_bottom = 360.0
+mouse_filter = 2
+
+[node name="BackgroundPanel" type="Panel" parent="Panels"]
+layout_mode = 2
+offset_right = 448.0
+offset_bottom = 360.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_fd8wr")
+
+[node name="UI_Panel" type="Panel" parent="Panels"]
+layout_mode = 2
+offset_left = 384.0
+offset_right = 640.0
+offset_bottom = 360.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_n2x6i")
+
+[node name="FeedbackLabel" type="Label" parent="Panels/UI_Panel"]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 62.0
+offset_bottom = 31.0
+theme_override_fonts/font = ExtResource("2_wm8yg")
+theme_override_font_sizes/font_size = 11
+text = "Troops"
+
+[node name="Scroller" type="ScrollContainer" parent="Panels/UI_Panel"]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 32.0
+offset_right = 256.0
+offset_bottom = 352.0
+
+[node name="TroopsContainer" type="VBoxContainer" parent="Panels/UI_Panel/Scroller"]
+layout_mode = 2
+
+[node name="Encounters" type="Control" parent="."]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Timers" type="Node" parent="."]
+
+[node name="EncounterTimer" type="Timer" parent="Timers"]
+wait_time = 5.0
+autostart = true
+
+[node name="MonthTimer" type="Timer" parent="Timers"]
+wait_time = 5.0
+autostart = true
+
+[connection signal="timeout" from="Timers/EncounterTimer" to="." method="_on_event_timer_timeout"]
+[connection signal="timeout" from="Timers/MonthTimer" to="." method="_on_month_timer_timeout"]

@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="EventResource" load_steps=5 format=3 uid="uid://x0e2mm2xdufu"]
+
+[ext_resource type="Script" uid="uid://tfkhon6b47q0" path="res://Scripts/Resources/Choices/choiceResource.gd" id="1_d65wa"]
+[ext_resource type="Resource" uid="uid://dhby6hio74h4g" path="res://Scripts/Resources/Choices/Contornar.tres" id="2_d65wa"]
+[ext_resource type="Resource" uid="uid://bb8dildgnhnvr" path="res://Scripts/Resources/Choices/Consertar.tres" id="3_off3g"]
+[ext_resource type="Script" uid="uid://t2sjpjt4c1xy" path="res://Scripts/Resources/Encounters/eventResource.gd" id="4_v4kf6"]
+
+[resource]
+script = ExtResource("4_v4kf6")
+event_text = "Ponte quebrada"
+event_type = 2
+isFaction = false
+choices = Array[ExtResource("1_d65wa")]([ExtResource("3_off3g"), ExtResource("2_d65wa")])
+required_faction_tags = Array[String]([])
